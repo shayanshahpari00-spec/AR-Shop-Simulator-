@@ -1,0 +1,8 @@
+{
+  "appId": "com.arshop.simulator",
+  "appName": "AR Shop Simulator",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
